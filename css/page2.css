@@ -1,0 +1,32 @@
+.myDiv{
+    height: 200px;
+    width: 250px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+#r1{
+    background-color: red;
+}
+
+#r2{
+    background-color: green;
+    position: relative;
+    /* left: 500px; */
+    /* top: 50px;
+    left: 30px; */
+    bottom: 30px;
+    right: 50px;
+}
+
+#r3{
+    background-color: pink;
+    position: absolute;
+    left: 50px;
+}
+
+#r4{
+    background-color: blue;
+    position: absolute;
+    left: 600px;
+}
